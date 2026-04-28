@@ -1,0 +1,7 @@
+{
+  "/openai": {
+    "target": "https://api.groq.com",
+    "secure": true,
+    "changeOrigin": true
+  }
+}
