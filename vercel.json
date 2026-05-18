@@ -1,0 +1,8 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist/angular-dev-workbench/browser",
+  "rewrites": [
+    { "source": "/openai/(.*)", "destination": "https://api.groq.com/openai/$1" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
